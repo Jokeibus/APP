@@ -41,3 +41,19 @@ app-example
 # generated native folders
 /ios
 /android
+
+node_modules/
+.expo/
+
+
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+**/.expo/
+
+# Pastas fora do projeto (Windows)
+../../.expo/
+../../divisor-times/
+
